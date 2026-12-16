@@ -1,16 +1,18 @@
-## Hi there 👋
+## Hi, I'm Law
 
-<!--
-**xLawrenceJames/xLawrenceJames** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Cyber security analyst in the UK, working in the Microsoft security stack. Before security I spent 14 years as a lead electrician.
 
-Here are some ideas to get you started:
+**What I focus on**
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- **Detection engineering and threat hunting:** KQL across Defender XDR and Sentinel, custom detections, investigation triage packs
+- **Automation:** Power Automate, Logic Apps, Azure Automation runbooks and Microsoft Graph, so the repetitive jobs actually get done
+- **Identity and access:** Entra ID, Conditional Access, PIM, access packages and access reviews
+- **Endpoint and cloud:** Intune, Autopilot, Defender for Endpoint, patch management, Defender for Cloud, Falco on AKS
+
+**Where to look**
+
+My write-ups are at **[xlawrencejames.github.io](https://xlawrencejames.github.io)**: real investigations (generalised), detections, and the engineering work behind them, each written as the problem, what I did and how it turned out.
+
+**Currently**
+
+Studying for SC-200, then AZ-500. Building a browser-based SOC training range with a working KQL engine, and learning to build AI agents.
