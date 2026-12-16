@@ -1,20 +1,22 @@
 ## Lawrence | Cyber Security Analyst
 
-Cyber security analyst based in the UK, specialising in detection engineering and security automation across the Microsoft security stack. Previously 14 years as a lead electrician.
+Cyber security analyst based in the UK, working across the Microsoft security stack. Previously 14 years as a lead electrician.
 
-### Focus areas
+### What I work on
 
-- **Detection engineering and threat hunting:** KQL across Defender XDR and Sentinel, custom detection rules, investigation and triage packs
-- **Security automation:** Power Automate, Logic Apps, Azure Automation runbooks and Microsoft Graph
-- **Identity and access management:** Entra ID, Conditional Access, PIM, access packages and access reviews
-- **Endpoint and cloud security:** Intune, Autopilot, Defender for Endpoint, patch management, Defender for Cloud and Falco on AKS
+- **Investigations:** triaging alerts and incidents in Defender XDR and Sentinel
+- **Identity and access:** Entra ID, Conditional Access, PIM, access packages and access reviews
+- **Endpoints:** Intune, Autopilot, Defender for Endpoint and patch management
+- **Cloud:** Defender for Cloud, Azure and AKS
+
+To support that work I write KQL hunting queries and detections, and build small automations with Power Automate, Logic Apps and Azure Automation runbooks. These are skills I'm actively developing.
 
 ### Portfolio
 
-Write-ups of investigations, detections and engineering work are published at **[xlawrencejames.github.io](https://xlawrencejames.github.io)**. Each covers the problem, the approach and the outcome. All examples are generalised.
+Write-ups of my work are at **[xlawrencejames.github.io](https://xlawrencejames.github.io)**. Each covers the problem, what I did and the outcome. All examples are generalised.
 
-### Current development
+### Currently
 
 - Studying for SC-200, followed by AZ-500 (CompTIA Security+ certified)
-- Building a browser-based SOC training range with a working KQL engine
-- Building AI agents to automate threat intelligence and news monitoring
+- Building a browser-based SOC training range with a working KQL engine as a side project
+- Learning to build AI agents
