@@ -1,22 +1,24 @@
 ## Lawrence | Cyber Security Analyst
 
-Cyber security analyst based in the UK, working across the Microsoft security stack. Previously 14 years as a lead electrician.
+Security analyst in the UK with over three years in a Microsoft E5 environment. Previously 14 years as a lead electrician.
 
-### What I work on
+### What I do
 
-- **Investigations:** triaging alerts and incidents in Defender XDR and Sentinel
+- **Incident response:** investigating endpoint, identity, email and cloud alerts in Defender XDR and Sentinel, through to containment and write-up
+- **Detections and hunting:** KQL hunts for emerging threats, custom detections and triage packs
 - **Identity and access:** Entra ID, Conditional Access, PIM, access packages and access reviews
-- **Endpoints:** Intune, Autopilot, Defender for Endpoint and patch management
-- **Cloud:** Defender for Cloud, Azure and AKS
-
-To support that work I write KQL hunting queries and detections, and build small automations with Power Automate, Logic Apps and Azure Automation runbooks. These are skills I'm actively developing.
+- **Endpoint and patching:** Intune, Autopilot, Defender for Endpoint, ASR and Windows and third-party patching
+- **Cloud and containers:** Defender for Cloud, Azure exposure checks, Sentinel cost management and Falco on AKS
+- **Automation:** Power Automate, Logic Apps, Azure Automation runbooks and Microsoft Graph
 
 ### Portfolio
 
-Write-ups of my work are at **[xlawrencejames.github.io](https://xlawrencejames.github.io)**. Each covers the problem, what I did and the outcome. All examples are generalised.
+**[xlawrencejames.github.io](https://xlawrencejames.github.io)**: write-ups of investigations, detections and engineering work, each covering the problem, what I did and the outcome. All examples are generalised.
 
-### Currently
+### Side project
 
-- Studying for SC-200, followed by AZ-500 (CompTIA Security+ certified)
-- Building a browser-based SOC training range with a working KQL engine as a side project
-- Learning to build AI agents
+**[Blueprint Analyst](https://blueprintanalyst.com)**: a browser-based SOC training range that mirrors a real analyst portal, with realistic incidents and a working KQL engine.
+
+### Certifications
+
+CompTIA Security+ · SC-200 in progress · AZ-500 next
