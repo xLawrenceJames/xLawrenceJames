@@ -22,3 +22,7 @@ Security analyst in the UK with over three years in a Microsoft E5 environment. 
 ### Certifications
 
 CompTIA Security+ · SC-200 in progress · AZ-500 next
+
+### Contact
+
+[LinkedIn](https://www.linkedin.com/in/lawrence-wilkins/)
